@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Slider</title>
+  </head>
+  <body>
+    <div class="content">
+      <header class="title">IMAGE CAROUSEL</header>
+      <main class="slider">
+        <div class="slider__carousel carousel">
+          <button class="carousel__btn carousel__btn-prev">
+            <img
+              class="carousel__btn-left"
+              src="./assets/right.svg"
+              alt="Назад"
+            />
+          </button>
+
+          <div class="carousel__container">
+            <ul class="carousel__list list">
+              <li class="list__item">
+                <img src="./assets/img_empty.png" alt="фото 1" />
+              </li>
+              <li class="list__item active">
+                <img src="./assets/img1.png" alt="фото 1" />
+              </li>
+              <li class="list__item">
+                <img src="./assets/img2.png" alt="фото 2" />
+              </li>
+              <li class="list__item">
+                <img src="./assets/img3.png" alt="фото 3" />
+              </li>
+              <li class="list__item">
+                <img src="./assets/img4.png" alt="фото 4" />
+              </li>
+              <li class="list__item">
+                <img src="./assets/img5.png" alt="фото 5" />
+              </li>
+              <li class="list__item">
+                <img src="./assets/img6.png" alt="фото 6" />
+              </li>
+              <li class="list__item">
+                <img src="./assets/img_empty.png" alt="фото 1" />
+              </li>
+            </ul>
+          </div>
+
+          <button class="carousel__btn carousel__btn-next">
+            <img
+              class="carousel__btn-right"
+              src="./assets/left.svg"
+              alt="Вперёд"
+            />
+          </button>
+        </div>
+
+        <button class="slider__btn">Follow</button>
+      </main>
+      <footer class="footer">VINCENT</footer>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>
