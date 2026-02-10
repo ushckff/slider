@@ -73,6 +73,7 @@ html {
   align-items: center;
   gap: 20px;
   height: 256px;
+  padding-left: 164px;
   list-style: none;
   transition: transform 0.3s ease;
 }
